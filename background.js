@@ -127,12 +127,15 @@ function extractBookmarks(bookmarkNodes) {
   function traverse(nodes) {
     for (const node of nodes) {
       if (node.url) {
-        bookmarks.push({
-          id: node.id,
-          title: node.title,
-          url: node.url,
-          parentId: node.parentId
-        });
+        // Skip JavaScript bookmarklets and other unsupported protocols
+        if (node.url.startsWith('http://') || node.url.startsWith('https://')) {
+          bookmarks.push({
+            id: node.id,
+            title: node.title,
+            url: node.url,
+            parentId: node.parentId
+          });
+        }
       } else if (node.children) {
         traverse(node.children);
       }
