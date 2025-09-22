@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      width: 300px;
+      padding: 15px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 14px;
+    }
+    
+    .header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    
+    .header h1 {
+      margin: 0;
+      font-size: 18px;
+      color: #333;
+    }
+    
+    .status {
+      background: #f5f5f5;
+      padding: 10px;
+      border-radius: 5px;
+      margin-bottom: 15px;
+      min-height: 20px;
+    }
+    
+    .progress-bar {
+      width: 100%;
+      height: 8px;
+      background: #e0e0e0;
+      border-radius: 4px;
+      overflow: hidden;
+      margin: 10px 0;
+    }
+    
+    .progress-fill {
+      height: 100%;
+      background: #4CAF50;
+      width: 0%;
+      transition: width 0.3s ease;
+    }
+    
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 14px;
+      margin: 5px 0;
+    }
+    
+    button:hover {
+      background: #45a049;
+    }
+    
+    button:disabled {
+      background: #cccccc;
+      cursor: not-allowed;
+    }
+    
+    .stop-button {
+      background: #f44336 !important;
+    }
+    
+    .stop-button:hover {
+      background: #d32f2f !important;
+    }
+    
+    .results {
+      margin-top: 15px;
+      font-size: 12px;
+    }
+    
+    .result-item {
+      margin: 5px 0;
+      padding: 5px;
+      border-radius: 3px;
+    }
+    
+    .dead {
+      background: #ffebee;
+      color: #c62828;
+    }
+    
+    .alive {
+      background: #e8f5e8;
+      color: #2e7d32;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>🔗 Bookmark Health Checker</h1>
+  </div>
+  
+  <div class="status" id="status">
+    Ready to check bookmarks
+  </div>
+  
+  <div class="progress-bar" id="progressBar" style="display: none;">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+  
+  <button id="checkBookmarks">Check All Bookmarks</button>
+  <button id="stopCheck" class="stop-button" style="display: none;">🛑 Stop Checking</button>
+  <button id="viewDeadFolder">View Dead Bookmarks Folder</button>
+  
+  <div class="results" id="results"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

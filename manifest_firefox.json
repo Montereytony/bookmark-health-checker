@@ -1,0 +1,23 @@
+{
+  "manifest_version": 2,
+  "name": "Bookmark Health Checker",
+  "version": "1.0",
+  "description": "Checks bookmarks for broken links and moves dead ones to a separate folder",
+  
+  "permissions": [
+    "bookmarks",
+    "activeTab",
+    "storage",
+    "<all_urls>"
+  ],
+  
+  "background": {
+    "scripts": ["background_firefox.js"],
+    "persistent": false
+  },
+  
+  "browser_action": {
+    "default_popup": "popup.html",
+    "default_title": "Check Bookmark Health"
+  }
+}

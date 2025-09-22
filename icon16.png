@@ -1,0 +1,20 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="64" cy="64" r="60" fill="#4CAF50" stroke="#2E7D32" stroke-width="4"/>
+  
+  <!-- Bookmark icon -->
+  <path d="M40 30 L88 30 Q92 30 92 34 L92 100 L64 85 L36 100 L36 34 Q36 30 40 30 Z" 
+        fill="white" stroke="#2E7D32" stroke-width="2"/>
+  
+  <!-- Health check mark -->
+  <path d="M75 45 L85 55 L95 40" 
+        fill="none" stroke="#2E7D32" stroke-width="4" stroke-linecap="round"/>
+  
+  <!-- Small link icon -->
+  <circle cx="50" cy="55" r="3" fill="#2E7D32"/>
+  <circle cx="60" cy="55" r="3" fill="#2E7D32"/>
+  <path d="M47 55 Q44 52 47 49 Q50 46 53 49" 
+        fill="none" stroke="#2E7D32" stroke-width="2" stroke-linecap="round"/>
+  <path d="M57 55 Q60 58 63 55 Q66 52 63 49" 
+        fill="none" stroke="#2E7D32" stroke-width="2" stroke-linecap="round"/>
+</svg>

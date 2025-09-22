@@ -1,0 +1,50 @@
+{
+  "name": "bookmark-health-checker",
+  "version": "1.0.0",
+  "description": "Browser extension that checks bookmarks for broken links and organizes them automatically",
+  "main": "background.js",
+  "scripts": {
+    "build": "echo 'No build process needed - ready to load as unpacked extension'",
+    "test": "echo 'Manual testing required - load in browser and test functionality'",
+    "lint": "echo 'Consider adding ESLint for code quality'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gergy/bookmark-health-checker.git"
+  },
+  "keywords": [
+    "bookmarks",
+    "browser-extension",
+    "chrome-extension",
+    "firefox-addon",
+    "bookmark-manager",
+    "dead-links",
+    "link-checker",
+    "productivity",
+    "organization",
+    "web-tools"
+  ],
+  "authors": [
+    {
+      "name": "Gergy",
+      "role": "Lead Developer"
+    },
+    {
+      "name": "MontereyTony", 
+      "role": "Feature Design & Testing"
+    }
+  ],
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Gergy/bookmark-health-checker/issues"
+  },
+  "homepage": "https://github.com/Gergy/bookmark-health-checker#readme",
+  "engines": {
+    "browser": "Chrome 88+, Firefox 85+, Brave (Current)"
+  },
+  "browserslist": [
+    "Chrome >= 88",
+    "Firefox >= 85",
+    "last 2 versions"
+  ]
+}
